@@ -1,0 +1,171 @@
+[
+  {
+    "emp_id": "EMP001",
+    "name": "김민준",
+    "department": "AI개발팀",
+    "position": "과장",
+    "years_exp": 7,
+    "skills": ["Python", "LangChain", "LangGraph", "RAG", "FastAPI", "PyTorch", "SQL", "Docker"],
+    "certifications": ["AWS Solutions Architect", "Google ML Engineer"],
+    "project_history": [
+      "고객 CS 자동화 챗봇 개발 (LLM + RAG, 2024)",
+      "사내 문서 검색 시스템 구축 (FAISS + GPT-4, 2023)",
+      "물류 수요 예측 모델 개발 (XGBoost, 2022)"
+    ],
+    "availability": true,
+    "available_from": "2025-07-01",
+    "profile_summary": "AI/ML 전문가로 LangChain, LangGraph 기반 Agent 시스템 설계 및 RAG 파이프라인 구축 경험이 풍부합니다. Python 백엔드 개발과 MLOps에도 능숙하며, 실제 서비스 수준의 LLM 애플리케이션을 다수 개발한 경험이 있습니다."
+  },
+  {
+    "emp_id": "EMP002",
+    "name": "이서연",
+    "department": "데이터분석팀",
+    "position": "대리",
+    "years_exp": 4,
+    "skills": ["Python", "SQL", "Tableau", "Pandas", "Scikit-learn", "Power BI", "Spark"],
+    "certifications": ["데이터분석 준전문가(ADsP)", "SQL 전문가(SQLP)"],
+    "project_history": [
+      "마케팅 고객 세그멘테이션 분석 (2024)",
+      "매출 이상탐지 대시보드 구축 (Tableau, 2023)",
+      "A/B 테스트 분석 자동화 파이프라인 (2023)"
+    ],
+    "availability": true,
+    "available_from": "2025-07-15",
+    "profile_summary": "데이터 분석 및 시각화 전문가로 SQL, Python을 활용한 비즈니스 인사이트 도출 경험이 많습니다. Tableau, Power BI를 활용한 대시보드 설계와 통계 기반 A/B 테스트 설계에 강점이 있습니다."
+  },
+  {
+    "emp_id": "EMP003",
+    "name": "박지훈",
+    "department": "백엔드개발팀",
+    "position": "차장",
+    "years_exp": 10,
+    "skills": ["Java", "Spring Boot", "Kubernetes", "Docker", "MSA", "Kafka", "Redis", "PostgreSQL"],
+    "certifications": ["AWS DevOps Professional", "CKA(Kubernetes)"],
+    "project_history": [
+      "대용량 결제 서비스 MSA 전환 프로젝트 (2024)",
+      "실시간 데이터 스트리밍 파이프라인 구축 (Kafka, 2023)",
+      "사내 DevOps 플랫폼 구축 및 운영 (2022)"
+    ],
+    "availability": false,
+    "available_from": "2025-09-01",
+    "profile_summary": "10년 경력의 백엔드/인프라 전문가로 MSA 설계, Kubernetes 기반 배포 자동화, Kafka 스트리밍 아키텍처에 강점이 있습니다. 대규모 트래픽 처리와 고가용성 시스템 설계 경험이 풍부합니다."
+  },
+  {
+    "emp_id": "EMP004",
+    "name": "최유진",
+    "department": "AI개발팀",
+    "position": "사원",
+    "years_exp": 2,
+    "skills": ["Python", "PyTorch", "HuggingFace", "LangChain", "Streamlit", "Git"],
+    "certifications": ["정보처리기사"],
+    "project_history": [
+      "감성 분석 모델 파인튜닝 (BERT, 2024)",
+      "RAG 기반 FAQ 챗봇 프로토타입 개발 (2024)"
+    ],
+    "availability": true,
+    "available_from": "2025-07-01",
+    "profile_summary": "AI/LLM 분야의 신진 개발자로 HuggingFace 모델 파인튜닝과 LangChain 기반 챗봇 개발 경험이 있습니다. 최신 AI 기술 트렌드에 빠르게 적응하며, Streamlit을 활용한 AI 데모 개발에 능숙합니다."
+  },
+  {
+    "emp_id": "EMP005",
+    "name": "정현수",
+    "department": "프론트엔드팀",
+    "position": "대리",
+    "years_exp": 5,
+    "skills": ["React", "TypeScript", "Next.js", "TailwindCSS", "GraphQL", "Vue.js"],
+    "certifications": ["정보처리기사"],
+    "project_history": [
+      "사내 HR 포털 프론트엔드 개발 (React + TypeScript, 2024)",
+      "B2C 쇼핑몰 UI/UX 리뉴얼 (Next.js, 2023)",
+      "대시보드 컴포넌트 라이브러리 개발 (2022)"
+    ],
+    "availability": true,
+    "available_from": "2025-07-01",
+    "profile_summary": "React 및 Next.js 전문 프론트엔드 개발자로 TypeScript 기반의 대규모 SPA 개발 경험이 풍부합니다. UI/UX 설계 감각이 뛰어나며, 복잡한 상태 관리와 성능 최적화에 강점이 있습니다."
+  },
+  {
+    "emp_id": "EMP006",
+    "name": "한소희",
+    "department": "데이터엔지니어링팀",
+    "position": "과장",
+    "years_exp": 8,
+    "skills": ["Python", "Airflow", "Spark", "dbt", "Snowflake", "Kafka", "SQL", "GCP"],
+    "certifications": ["GCP Professional Data Engineer", "Databricks Certified"],
+    "project_history": [
+      "클라우드 데이터 레이크하우스 구축 (Snowflake + dbt, 2024)",
+      "배치 및 실시간 데이터 파이프라인 통합 (Airflow + Kafka, 2023)",
+      "사내 데이터 거버넌스 체계 수립 (2022)"
+    ],
+    "availability": true,
+    "available_from": "2025-08-01",
+    "profile_summary": "데이터 엔지니어링 전문가로 클라우드 기반 데이터 플랫폼 설계 및 운영 경험이 풍부합니다. Airflow, Spark 기반 ELT 파이프라인과 dbt를 활용한 데이터 모델링에 강점이 있습니다."
+  },
+  {
+    "emp_id": "EMP007",
+    "name": "오준혁",
+    "department": "보안팀",
+    "position": "차장",
+    "years_exp": 11,
+    "skills": ["Python", "보안감사", "SIEM", "Zero Trust", "WAF", "취약점분석", "ISMS"],
+    "certifications": ["CISSP", "ISMS-P 인증심사원", "CEH"],
+    "project_history": [
+      "ISMS-P 인증 획득 프로젝트 리드 (2024)",
+      "제로트러스트 네트워크 접근제어 구축 (2023)",
+      "사내 취약점 관리 자동화 시스템 개발 (2022)"
+    ],
+    "availability": false,
+    "available_from": "2025-10-01",
+    "profile_summary": "정보보안 전문가로 ISMS-P 인증 대응, 제로트러스트 아키텍처 설계, SIEM 운영 경험이 풍부합니다. 보안 감사 및 취약점 관리 자동화에 강점이 있으며, 금융/공공 도메인 보안 프로젝트를 다수 수행했습니다."
+  },
+  {
+    "emp_id": "EMP008",
+    "name": "임채원",
+    "department": "AI개발팀",
+    "position": "부장",
+    "years_exp": 15,
+    "skills": ["Python", "MLOps", "LangChain", "Architecture Design", "Azure OpenAI", "RAG", "팀관리", "Kubernetes"],
+    "certifications": ["Azure AI Engineer Associate", "PMP"],
+    "project_history": [
+      "전사 AI 플랫폼 아키텍처 설계 및 구축 리드 (2024)",
+      "LLM 기반 고객 상담 자동화 서비스 출시 (2023)",
+      "MLOps 체계 수립 및 모델 거버넌스 구축 (2022)"
+    ],
+    "availability": true,
+    "available_from": "2025-07-01",
+    "profile_summary": "15년 경력의 AI/ML 아키텍트로 전사 AI 플랫폼 설계부터 LLM 서비스 상용화까지 풀스택 경험을 보유하고 있습니다. 기술 리더십과 팀 관리 역량을 겸비하며, Azure OpenAI 기반 엔터프라이즈 AI 프로젝트 전문가입니다."
+  },
+  {
+    "emp_id": "EMP009",
+    "name": "신다은",
+    "department": "프로덕트팀",
+    "position": "대리",
+    "years_exp": 4,
+    "skills": ["Figma", "UI/UX Design", "사용자 리서치", "프로토타이핑", "Notion", "JIRA"],
+    "certifications": ["HCI 전문가"],
+    "project_history": [
+      "AI 서비스 UX 리서치 및 디자인 시스템 구축 (2024)",
+      "모바일 앱 리뉴얼 UX 설계 (2023)",
+      "내부 툴 사용성 개선 프로젝트 (2022)"
+    ],
+    "availability": true,
+    "available_from": "2025-07-01",
+    "profile_summary": "UX/UI 디자이너로 사용자 리서치 기반의 제품 설계와 AI 서비스 인터페이스 경험이 있습니다. Figma를 활용한 디자인 시스템 구축과 프로토타이핑에 능숙하며, 개발팀과의 협업 커뮤니케이션 능력이 뛰어납니다."
+  },
+  {
+    "emp_id": "EMP010",
+    "name": "강태양",
+    "department": "백엔드개발팀",
+    "position": "과장",
+    "years_exp": 7,
+    "skills": ["Python", "FastAPI", "Django", "PostgreSQL", "Redis", "Docker", "REST API", "gRPC"],
+    "certifications": ["AWS Developer Associate"],
+    "project_history": [
+      "AI 모델 서빙 API 서버 개발 (FastAPI + Docker, 2024)",
+      "사내 인증/권한 관리 서비스 개발 (2023)",
+      "대용량 파일 처리 비동기 서버 구축 (2022)"
+    ],
+    "availability": true,
+    "available_from": "2025-07-01",
+    "profile_summary": "Python 백엔드 전문가로 FastAPI 기반 고성능 API 서버 개발과 AI 모델 서빙 인프라 구축 경험이 풍부합니다. 비동기 처리, 캐싱 최적화, Docker 기반 배포에 강점이 있으며 AI 개발팀과의 협업 경험이 많습니다."
+  }
+]
